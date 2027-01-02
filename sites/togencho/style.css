@@ -232,18 +232,87 @@ li::marker {
     letter-spacing: -0.065em;
 }
 
-.home-hero .eyebrow {
-    position: relative;
-    z-index: 1;
+.app-icon {
+    display: block;
+    width: 96px;
+    height: 96px;
+    margin-bottom: 20px;
+    border-radius: 22px;
 }
 
-.home-hero p:last-child {
-    position: relative;
-    z-index: 1;
+.home-lead {
+    margin-bottom: 10px;
+    font-size: clamp(1.15rem, 3.4vw, 1.5rem);
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.home-summary {
     max-width: 34em;
-    margin: 0;
+    margin-bottom: 26px;
     color: #57534b;
-    font-size: 1.05rem;
+}
+
+.store-button {
+    display: inline-flex;
+    min-height: 52px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 28px;
+    border-radius: 14px;
+    color: #fff;
+    background: var(--ink);
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms ease;
+}
+
+.store-button:hover {
+    color: #fff;
+    background: #3a3630;
+}
+
+.store-note {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.screen-section h2,
+.feature-section h2 {
+    margin-top: 0;
+}
+
+.screen-section,
+.feature-section {
+    margin-bottom: 38px;
+}
+
+.screen-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.screen-list li {
+    margin: 0;
+    padding: 0;
+}
+
+.screen-list img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+.feature-note {
+    margin-bottom: 0.6em;
+    color: var(--muted);
+    font-size: 0.9rem;
 }
 
 .link-section h2 {
@@ -376,6 +445,22 @@ li::marker {
     .home-hero {
         margin: -8px -8px 30px;
         padding: 34px 24px;
+    }
+
+    .store-button {
+        width: 100%;
+    }
+
+    .screen-list {
+        grid-template-columns: repeat(3, 68%);
+        gap: 12px;
+        overflow-x: auto;
+        padding-bottom: 10px;
+        scroll-snap-type: x proximity;
+    }
+
+    .screen-list li {
+        scroll-snap-align: start;
     }
 
     .link-list {
